@@ -15,7 +15,7 @@ jobs:
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     - name: Appknox GitHub action
-      uses: appknox/appknox-github-action@1.1.2
+      uses: appknox/appknox-github-action@1.2.1
       with:
         appknox_access_token: ${{ secrets.APPKNOX_ACCESS_TOKEN }}
         file_path: app/app-debug.apk
